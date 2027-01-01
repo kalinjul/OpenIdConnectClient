@@ -16,7 +16,7 @@ let package = Package(
         .binaryTarget(
             name: "OpenIdConnectClient",
             url: "https://github.com/kalinjul/OpenIdConnectClient/releases/download/main/OpenIdConnectClient.zip",
-            checksum: "c627e6b668eccefb6d8f9ae0273360e057a767ac0b4a3f0f8eefa0d59dc29055"
+            checksum: "9c1a83f831a4afeb549db0fc1ce7937c5fc19816cdde84e35dc295173ad0fab3"
         ),
     ]
 )
